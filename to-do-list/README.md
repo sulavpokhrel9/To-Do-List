@@ -1,12 +1,17 @@
-# React + Vite
+📌 To-Do List App – Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The To-Do List App is a simple yet powerful task management application built with React. It helps you stay organized by allowing you to add, complete, and delete tasks with ease.
 
-Currently, two official plugins are available:
+✨ Key Features:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+➕ Add Tasks – Quickly add tasks you need to complete.
 
-## Expanding the ESLint configuration
+✅ Mark as Completed – Toggle tasks as done by clicking on them.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+❌ Delete Tasks – Remove tasks that are no longer needed.
+
+📊 Task Statistics – View real-time counts of pending and completed tasks.
+
+🎨 Modern UI – Clean and responsive design with gradient background, task cards, and smooth animations.
+
+This app is lightweight, user-friendly, and perfect for managing daily to-dos. Whether it’s for personal productivity or learning React fundamentals, it provides an engaging and practical project experience.
